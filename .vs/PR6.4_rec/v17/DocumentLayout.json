@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Student\\PR6.4_rec\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A08075C8-07B8-5080-BEE0-D44328B636E1}|UnitTest6.4_rec\\UnitTest6.4_rec.vcxproj|C:\\Student\\PR6.4_rec\\UnitTest6.4_rec\\UnitTest6.4_rec.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A08075C8-07B8-5080-BEE0-D44328B636E1}|UnitTest6.4_rec\\UnitTest6.4_rec.vcxproj|solutionrelative:UnitTest6.4_rec\\UnitTest6.4_rec.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BB0E92-16A1-41A4-B0DA-FEF689C93B59}|PR6.4_rec\\PR6.4_rec.vcxproj|C:\\Student\\PR6.4_rec\\PR6.4_rec\\Lab6.4_rec.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{54BB0E92-16A1-41A4-B0DA-FEF689C93B59}|PR6.4_rec\\PR6.4_rec.vcxproj|solutionrelative:PR6.4_rec\\Lab6.4_rec.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest6.4_rec.cpp",
+              "DocumentMoniker": "C:\\Student\\PR6.4_rec\\UnitTest6.4_rec\\UnitTest6.4_rec.cpp",
+              "RelativeDocumentMoniker": "UnitTest6.4_rec\\UnitTest6.4_rec.cpp",
+              "ToolTip": "C:\\Student\\PR6.4_rec\\UnitTest6.4_rec\\UnitTest6.4_rec.cpp",
+              "RelativeToolTip": "UnitTest6.4_rec\\UnitTest6.4_rec.cpp",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAAEsAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-11T14:35:39.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Lab6.4_rec.cpp",
+              "DocumentMoniker": "C:\\Student\\PR6.4_rec\\PR6.4_rec\\Lab6.4_rec.cpp",
+              "RelativeDocumentMoniker": "PR6.4_rec\\Lab6.4_rec.cpp",
+              "ToolTip": "C:\\Student\\PR6.4_rec\\PR6.4_rec\\Lab6.4_rec.cpp",
+              "RelativeToolTip": "PR6.4_rec\\Lab6.4_rec.cpp",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAAAJ0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-11T14:26:50.223Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
